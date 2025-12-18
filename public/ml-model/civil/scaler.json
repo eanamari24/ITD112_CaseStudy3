@@ -1,0 +1,17 @@
+{
+  "mins": {
+    "single": 8513,
+    "married": 6607,
+    "widowed": 0,
+    "divorced": 118,
+    "total": 15703
+  },
+  "maxs": {
+    "single": 273085,
+    "married": 196966,
+    "widowed": 0,
+    "divorced": 4497,
+    "total": 490374
+  },
+  "lookback": 3
+}

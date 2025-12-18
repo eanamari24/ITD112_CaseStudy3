@@ -1,0 +1,13 @@
+{
+  "mins": {
+    "male": 14629,
+    "female": 24380,
+    "total": 39009
+  },
+  "maxs": {
+    "male": 40079,
+    "female": 52919,
+    "total": 92998
+  },
+  "lookback": 3
+}

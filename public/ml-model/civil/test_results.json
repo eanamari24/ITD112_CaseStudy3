@@ -1,0 +1,38 @@
+[
+  {
+    "year": 2015,
+    "actual": 371992.0052230358,
+    "predicted": null,
+    "error": null
+  },
+  {
+    "year": 2016,
+    "actual": 357415.99909973145,
+    "predicted": null,
+    "error": null
+  },
+  {
+    "year": 2017,
+    "actual": 319116.0002154708,
+    "predicted": null,
+    "error": null
+  },
+  {
+    "year": 2018,
+    "actual": 490374,
+    "predicted": null,
+    "error": null
+  },
+  {
+    "year": 2019,
+    "actual": 65164.0002149418,
+    "predicted": null,
+    "error": null
+  },
+  {
+    "year": 2020,
+    "actual": 15703,
+    "predicted": null,
+    "error": null
+  }
+]
